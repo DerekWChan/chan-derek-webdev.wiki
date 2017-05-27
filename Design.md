@@ -1,1 +1,1 @@
-Lorem ipsum
+![](http://imgur.com/a/wUcRJ)
